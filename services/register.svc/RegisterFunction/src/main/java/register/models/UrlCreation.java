@@ -20,7 +20,7 @@ public class UrlCreation {
     public void setUrl(String url) throws Exception {
         try {
             this.url = new URI(url).toURL();
-        } catch (URISyntaxException | MalformedURLException _) {
+        } catch (URISyntaxException | MalformedURLException | IllegalArgumentException e) {
             throw new Exception("Cannot be parsed to URL");
         }
     }
