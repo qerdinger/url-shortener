@@ -1,0 +1,10 @@
+{
+  "body": "{\"url\": \"https://example.com/path\"}",
+  "resource": "/register/",
+  "path": "/register/",
+  "httpMethod": "POST",
+  "isBase64Encoded": false,
+  "headers": {
+    "Content-Type": "application/json"
+  }
+}
